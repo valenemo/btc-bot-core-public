@@ -1,0 +1,8 @@
+relative_path,purpose,public_safe,contains_secrets,contains_private_code,contains_runtime_state,publish_to_public_repo
+README.md,purpose/public instructions,true,false,false,false,true
+index.html,public whitepaper page,true,false,false,false,true
+.nojekyll,github pages static control,true,false,false,false,true
+deployment_manifest_step96c_v01.json,export deployment contract,true,false,false,false,true
+integrity_manifest_step96c_v01.json,file integrity contract,true,false,false,false,true
+SECURITY_SUMMARY.md,public security positioning,true,false,false,false,true
+GITHUB_PAGES_SETUP.md,manual pages setup,true,false,false,false,true

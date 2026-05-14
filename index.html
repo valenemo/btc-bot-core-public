@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BTC Bot Core - Security & Operating Whitepaper</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --ink: #1d2530;
+      --muted: #586476;
+      --line: #d9e1ec;
+      --ok: #0f7a39;
+      --warn: #8a4b00;
+      --bad: #9f1d2b;
+      --accent: #1f5da8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #eef3fb 0%, #f8fafd 100%);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 28px 18px 48px; }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(14, 25, 40, 0.06);
+    }
+    h1 { margin: 0 0 8px; font-size: 2rem; }
+    .subtitle { color: var(--muted); margin: 0; font-size: 1.03rem; }
+    .grid {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .badge {
+      background: #f7fbff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .badge h3 { margin: 0 0 4px; font-size: 0.92rem; color: var(--muted); }
+    .badge p { margin: 0; font-weight: 600; }
+    .ok { color: var(--ok); }
+    .warn { color: var(--warn); }
+    .section {
+      margin-top: 16px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    h2 { margin: 0 0 10px; font-size: 1.25rem; }
+    ul { margin: 0; padding-left: 20px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.95rem;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 9px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f1f6fd; }
+    .callout {
+      border-left: 4px solid var(--accent);
+      background: #f5f9ff;
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin: 10px 0;
+    }
+    .small { font-size: 0.92rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>BTC Bot Core - Security &amp; Operating Whitepaper</h1>
+      <p class="subtitle">A staged, safety-gated BTCUSDT automation framework for public proof, testnet validation, controlled API access, and audit-ready operations.</p>
+      <div class="grid">
+        <div class="badge"><h3>Current Security Level</h3><p class="ok">KEY_LEVEL_0 - No Keys / Public-Read Only</p></div>
+        <div class="badge"><h3>No-Secrets Scan</h3><p class="ok">STEP94_NO_SECRETS_SCAN_PASS (zero findings)</p></div>
+        <div class="badge"><h3>Manual Approval Required</h3><p>Before any KEY_LEVEL_1 key-read transition</p></div>
+        <div class="badge"><h3>Symbol Scope</h3><p>BTCUSDT-only lock active</p></div>
+      </div>
+    </div>
+
+    <section class="section"><h2>1. Executive Summary</h2>
+      <p>BTC Bot Core is not a black-box profit promise. It is a staged, safety-gated BTCUSDT automation framework focused on controlled validation, transparent evidence, and fail-closed operations.</p>
+    </section>
+
+    <section class="section"><h2>2. Current Status</h2>
+      <ul>
+        <li>Completed through Step 94.</li>
+        <li>Current security level: KEY_LEVEL_0 - No Keys / Public-Read Only.</li>
+        <li>API Key Security Counter is active.</li>
+        <li>No-secrets scan passed.</li>
+        <li>BTCUSDT-only lock is active.</li>
+      </ul>
+    </section>
+
+    <section class="section"><h2>3. What the System Does</h2>
+      <ul>
+        <li>Paper runtime execution and status outputs.</li>
+        <li>Public proof dashboard model.</li>
+        <li>Public/private dashboard data separation.</li>
+        <li>Binance testnet readiness pathway.</li>
+        <li>Versioned evidence and validation reporting.</li>
+      </ul>
+    </section>
+
+    <section class="section"><h2>4. What the System Does NOT Do by Default</h2>
+      <div class="callout"><strong>What is Forbidden by Default:</strong> production keys, live orders, executor activation, private/account endpoint access, repo-stored secrets, guaranteed profit claims.</div>
+      <ul>
+        <li>Does not use production keys.</li>
+        <li>Does not place live orders.</li>
+        <li>Does not activate executor.</li>
+        <li>Does not access private/account endpoints by default.</li>
+        <li>Does not store keys in repo/package/outputs/logs.</li>
+        <li>Does not promise guaranteed profit.</li>
+      </ul>
+    </section>
+
+    <section class="section"><h2>5. Security Counter</h2>
+      <ul>
+        <li>No-secrets repository policy.</li>
+        <li>Local-only future key handling.</li>
+        <li>.gitignore reinforcement.</li>
+        <li>No-secrets scanner and masked findings model.</li>
+        <li>Fail-closed and manual approval gates.</li>
+        <li>Key masking required if keys are ever loaded in future approved steps.</li>
+      </ul>
+    </section>
+
+    <section class="section"><h2>6. API Key Permission Ladder</h2>
+      <table>
+        <thead><tr><th>Level</th><th>Description</th><th>Limits</th></tr></thead>
+        <tbody>
+          <tr><td>KEY_LEVEL_0</td><td>No keys / public-read only</td><td>Current level</td></tr>
+          <tr><td>KEY_LEVEL_1</td><td>local testnet key presence check only</td><td>No account, no orders, manual approval</td></tr>
+          <tr><td>KEY_LEVEL_2</td><td>testnet account read-only</td><td>No orders, manual approval</td></tr>
+          <tr><td>KEY_LEVEL_3</td><td>testnet order dry-run/validation only</td><td>No executor, manual approval</td></tr>
+          <tr><td>KEY_LEVEL_4</td><td>testnet paper-linked simulation</td><td>No real orders, manual approval</td></tr>
+          <tr><td>KEY_LEVEL_5</td><td>testnet real order allowed only after explicit HQ00 approval</td><td>Controlled executor only</td></tr>
+          <tr><td>KEY_LEVEL_6</td><td>production prohibited until separate HQ00 approval</td><td>Production blocked by default</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section"><h2>7. Build Evidence Trail</h2>
+      <table>
+        <thead><tr><th>Step</th><th>Title</th><th>Outcome</th></tr></thead>
+        <tbody>
+          <tr><td>Step 90</td><td>Credentials Hygiene Baseline</td><td>PASS</td></tr>
+          <tr><td>Step 91</td><td>Public-Read Static Skeleton</td><td>PASS</td></tr>
+          <tr><td>Step 92</td><td>Operator Public-Read Probe Contract</td><td>PASS</td></tr>
+          <tr><td>Step 93</td><td>Evidence Ingestion Contract</td><td>PASS</td></tr>
+          <tr><td>Step 94</td><td>API Key Security Counter / Local Secrets Gate</td><td>PASS</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section"><h2>8. Validation Status</h2>
+      <ul>
+        <li>STEP94_NO_SECRETS_SCAN_PASS</li>
+        <li>STEP94_VALIDATION_PASS</li>
+        <li>zero findings</li>
+        <li>protected diff empty</li>
+        <li>no keys read</li>
+        <li>no network calls</li>
+        <li>no private/account/order usage</li>
+        <li>no live/executor</li>
+      </ul>
+    </section>
+
+    <section class="section"><h2>9. Operating Rules</h2>
+      <ul>
+        <li>No live trading without explicit approval.</li>
+        <li>No production credentials without separate approval.</li>
+        <li>No executor activation by default.</li>
+        <li>BTCUSDT-only scope.</li>
+        <li>Versioned files only.</li>
+        <li>Validation before transition to next level.</li>
+      </ul>
+    </section>
+
+    <section class="section"><h2>10. Security Assurance Positioning</h2>
+      <p>Designed to align with OWASP ASVS and OWASP SAMM principles. Prepared for independent external security review.</p>
+      <p class="small">No claim is made of ISO/SOC2 certification, OWASP certification, or completed third-party audit.</p>
+    </section>
+
+    <section class="section"><h2>11. Buyer / Partner Confidence Notes</h2>
+      <ul>
+        <li>Staged control points reduce operational and credential risk.</li>
+        <li>Validation reports and security gates are versioned for traceability.</li>
+        <li>The operating model is structured for audit-ready operations.</li>
+      </ul>
+    </section>
+
+    <section class="section"><h2>12. Next Roadmap</h2>
+      <ul>
+        <li>Step 96: controlled KEY_LEVEL_1 readiness checklist or public whitepaper deployment pack.</li>
+        <li>Future: independent security review.</li>
+        <li>Future: external audit readiness.</li>
+      </ul>
+    </section>
+
+    <section class="section"><h2>13. Disclaimer</h2>
+      <ul>
+        <li>Not financial advice.</li>
+        <li>Trading involves risk.</li>
+        <li>No guaranteed returns.</li>
+        <li>Testnet/paper validation does not guarantee live performance.</li>
+        <li>Security controls reduce risk but do not eliminate all risk.</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>

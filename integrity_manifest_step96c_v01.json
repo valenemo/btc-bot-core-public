@@ -1,0 +1,14 @@
+{
+    "step":  "96C",
+    "source_file_path":  "docs/index.html",
+    "export_file_path":  "PUBLIC_REPO_EXPORT_STEP96C_V01/index.html",
+    "sha256":  "B3B0BB8164B59601E48D56217827306BC47E812E7E8CB5BF9948D1391A24B159",
+    "file_size_bytes":  9194,
+    "generated_timestamp_utc":  "2026-05-14T13:49:24Z",
+    "validation_status":  "PASS",
+    "no_external_scripts_assets_analytics":  true,
+    "no_secrets_confirmation":  true,
+    "disclaimer_present_confirmation":  true,
+    "private_source_code_excluded_confirmation":  true,
+    "protected_files_excluded_confirmation":  true
+}
